@@ -1,0 +1,11 @@
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\bin\Debug\net9.0\Domain.dll
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\Domain.dll
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Users\PraneetSharma\Documents\Reactivities\Domain\obj\Debug\net9.0\ref\Domain.dll
